@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+
+# Generated during test runs — don't commit these
+screenshots/
+baselines/
+reports/*.html
+reports/diffs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
